@@ -188,3 +188,13 @@ img { max-width: 100%; display: block; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; }
 }
+/* Contact form and preserved contact channels */
+.contact-form { display: grid; gap: 9px; margin: 18px 0 26px; }
+.contact-form label { color: #455568; font-size: .76rem; font-weight: 700; }
+.contact-form input, .contact-form textarea { width: 100%; border: 1px solid #d8e1e9; background: #f8fafc; color: #17283b; border-radius: 4px; padding: 12px 13px; font: 400 .86rem var(--font-body); resize: vertical; }
+.contact-form input:focus, .contact-form textarea:focus { outline: 2px solid rgba(22,121,169,.22); border-color: #1683b2; }
+.contact-form .button { border: 0; cursor: pointer; justify-self: start; margin-top: 7px; font-family: var(--font-body); }
+.contact-links { border-top: 1px solid #e8edf2; }
+.contact-links a { display: flex; justify-content: space-between; gap: 12px; padding: 12px 0; border-bottom: 1px solid #e8edf2; text-decoration: none; font-size: .82rem; font-weight: 700; }
+.contact-links a span:last-child { color: #8490a0; font-size: .72rem; font-weight: 400; text-align: right; }
+.contact-links a:hover { color: #127da9; }

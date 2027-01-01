@@ -492,3 +492,19 @@ body { background:#020b25; color:#f7f9ff; font-family:Georgia,"Times New Roman",
 @media(prefers-reduced-motion:reduce) {
  .data-panel,.chart-bars i,.panel-line path,.data-point{animation:none!important}
 }
+
+/* Optional light palette selected from the moon/sun control. */
+body.light-theme { background:#eaf1ff;color:#10264a; }
+body.light-theme .site-header { background:rgba(235,243,255,.97);border-color:#b6d1fa; }
+body.light-theme .brand-copy,body.light-theme .brand-copy strong,body.light-theme .nav-links a { color:#10264a; }
+body.light-theme .brand-copy small { color:#27466f; }
+body.light-theme .nav-links a:hover,body.light-theme .nav-links a.active { color:#fff; }
+body.light-theme .theme-toggle { background:#d8e8ff;color:#0757c8; }
+body.light-theme .about-section,body.light-theme .education-section,body.light-theme .skills-section,body.light-theme .experience-section,body.light-theme .projects-section,body.light-theme .contact-section,body.light-theme .achievements-section { background:#eaf1ff;color:#10264a; }
+body.light-theme .about-content p,body.light-theme .section-heading>p,body.light-theme .project-body p,body.light-theme .projects-note,body.light-theme .experience-card p,body.light-theme .experience-list,body.light-theme .contact-copy>p:not(.eyebrow) { color:#415777; }
+body.light-theme .experience-card,body.light-theme .contact-panel,body.light-theme .project-card,body.light-theme .skill-card,body.light-theme .education-detail,body.light-theme .achievement-card { background:#fff;color:#10264a;border-color:#c7d9f5; }
+body.light-theme .experience-card h3,body.light-theme .contact-panel h3,body.light-theme .project-body h3,body.light-theme .achievement-card strong { color:#10264a; }
+body.light-theme .contact-panel a,body.light-theme .footer-inner p,body.light-theme .footer-inner>span { color:#27466f; }
+body.light-theme .site-footer { background:#dce9ff; }
+body.light-theme .contact-form label { color:#27466f; }
+body.light-theme .contact-form input,body.light-theme .contact-form textarea { background:#f5f8ff;color:#10264a; }

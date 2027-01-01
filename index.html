@@ -1,651 +1,180 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <meta name="description"
-        content="Grace Ng'ang'a - Data Scientist, Data Analyst and Freelancer specializing in statistics, data analysis and computing.">
-
-    <title>Grace Nganga | Data Scientist</title>
-
-    <!-- Main CSS -->
-    <link rel="stylesheet" href="style.css">
-
-    <!-- Font Awesome Icons -->
-    <link rel="stylesheet"
-        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Grace Wambui Ng'ang'a — Applied Statistics graduate working across data analysis, data science and computing. Explore projects, skills and experience.">
+  <meta name="theme-color" content="#0b1220">
+  <meta property="og:title" content="Grace Wambui Ng'ang'a | Data & Analytics">
+  <meta property="og:description" content="Turning data into clear insights and practical solutions.">
+  <meta property="og:type" content="website">
+  <title>Grace Wambui Ng'ang'a | Data & Analytics</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
-
 <body>
-
-    <!-- ================= NAVIGATION ================= -->
-
-    <nav class="main-nav">
-        <ul>
-            <li>
-                <a href="#about">About Me</a>
-            </li>
-
-            <li>
-                <a href="#skills">Skills</a>
-            </li>
-
-            <li>
-                <a href="#projects">Projects</a>
-            </li>
-
-            <li>
-                <a href="#contact">Contact</a>
-            </li>
-        </ul>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Grace Ng'ang'a home">G<span>.</span></a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a class="nav-contact" href="#contact">Let's connect <span aria-hidden="true">↗</span></a>
+      </div>
     </nav>
+  </header>
 
-
-    <!-- ================= HERO SECTION ================= -->
-
-    <section class="hero">
-        <div class="hero-overlay"></div>
-        <div class="hero-content">
-            <img src="profile.jpg" alt="Grace Ng'ang'a" class="profile-photo">
-            <div class="hero-text-box">
-                <h1>Grace Ng'ang'a Portfolio</h1>
-                <p>Data Analyst | Data Scientist | Freelancer</p>
-            </div>
+  <main id="main">
+    <section class="hero section" id="home">
+      <div class="hero-glow hero-glow-one"></div>
+      <div class="hero-glow hero-glow-two"></div>
+      <div class="container hero-layout">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot"></span> OPEN TO OPPORTUNITIES</p>
+          <h1>Grace Wambui<br><span>Ng'ang'a.</span></h1>
+          <p class="hero-role">Data Analysis <i>/</i> Data Science <i>/</i> Freelancer</p>
+          <p class="hero-intro">I turn data into meaningful insights and practical solutions. With a background in applied statistics and computing, I enjoy exploring data, solving problems and making evidence-informed decisions.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">Explore my work <span aria-hidden="true">↗</span></a>
+            <a class="button button-quiet" href="#contact">Get in touch</a>
+          </div>
+          <div class="hero-socials" aria-label="Professional profiles">
+            <a href="https://github.com/Gracie2004" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            <a href="https://www.linkedin.com/in/grace-w-ng-ang-a-5a2b4636a" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+            <span>Eldoret, Kenya</span>
+          </div>
         </div>
+        <div class="hero-visual">
+          <div class="portrait-frame">
+            <img src="profile.jpg" alt="Portrait of Grace Wambui Ng'ang'a" class="profile-photo" onerror="this.style.display='none'; this.parentElement.classList.add('portrait-fallback');">
+            <div class="portrait-initials" aria-hidden="true">GW<span>.</span></div>
+          </div>
+          <div class="floating-note note-top"><span class="note-icon">✳</span><span>Curious mind.<br>Analytical approach.</span></div>
+          <div class="floating-note note-bottom"><strong>01</strong><span>Statistics meets<br>real-world impact</span></div>
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        </div>
+      </div>
+      <div class="container hero-bottom"><span>SCROLL TO EXPLORE</span><span class="scroll-line"></span><span>01 — 05</span></div>
     </section>
 
-
-    <!-- ================= ABOUT SECTION ================= -->
-
-    <section id="about">
-
-        <div class="about-container">
-
-            <h2>About Me</h2>
-
-            <p class="about-text">
-                I am a data science enthusiast with a strong foundation
-                in applied statistics and computing. I am passionate about
-                transforming data into insights that support evidence-based
-                decision-making. My interests include statistical modeling,
-                data analysis, and building data-driven solutions for
-                real-world problems.
-            </p>
-
+    <section class="section about-section" id="about">
+      <div class="container section-grid">
+        <div>
+          <p class="eyebrow">01 / ABOUT</p>
+          <h2>Grounded in statistics.<br><span class="muted-heading">Driven by curiosity.</span></h2>
         </div>
-
+        <div class="about-content">
+          <p class="lead">I am an Applied Statistics with Computing graduate from Moi University, Kenya, with a strong interest in data science, analytical problem-solving and technology.</p>
+          <p>I enjoy working across the data journey — from preparing and exploring datasets to communicating findings that can support better decisions. My academic training and practical attachment experience have strengthened my attention to detail, adaptability and ability to learn new tools.</p>
+          <p>I am continuing to build practical experience through projects in Python, R, SQL, Excel and business intelligence, while seeking opportunities to contribute to meaningful, data-informed work.</p>
+          <div class="about-facts">
+            <div><strong>Education</strong><span>BSc Applied Statistics with Computing</span></div>
+            <div><strong>Focus</strong><span>Analytics · Data Science · Computing</span></div>
+            <div><strong>Based in</strong><span>Eldoret, Kenya</span></div>
+          </div>
+        </div>
+      </div>
     </section>
 
-
-    <!-- ================= SKILLS SECTION ================= -->
-
-    <section id="skills" class="dashboard-section">
-
-        <!-- LEFT: SKILLS -->
-
-        <div class="skills-panel">
-
-            <h2>Skills</h2>
-
-
-            <div class="skill">
-
-                <label>Python Programming</label>
-
-                <div class="skill-bar">
-                    <div class="skill-fill"
-                        style="width: 90%;"
-                        title="90%">
-                    </div>
-                </div>
-
-            </div>
-
-
-            <div class="skill">
-
-                <label>R Programming</label>
-
-                <div class="skill-bar">
-                    <div class="skill-fill"
-                        style="width: 75%;"
-                        title="75%">
-                    </div>
-                </div>
-
-            </div>
-
-
-            <div class="skill">
-
-                <label>SPSS</label>
-
-                <div class="skill-bar">
-                    <div class="skill-fill"
-                        style="width: 85%;"
-                        title="85%">
-                    </div>
-                </div>
-
-            </div>
-
-
-            <div class="skill">
-
-                <label>SQL</label>
-
-                <div class="skill-bar">
-                    <div class="skill-fill"
-                        style="width: 80%;"
-                        title="80%">
-                    </div>
-                </div>
-
-            </div>
-
-
-            <div class="skill">
-
-                <label>Jupyter Notebook</label>
-
-                <div class="skill-bar">
-                    <div class="skill-fill"
-                        style="width: 90%;"
-                        title="90%">
-                    </div>
-                </div>
-
-            </div>
-
-
-            <div class="skill">
-
-                <label>Power BI</label>
-
-                <div class="skill-bar">
-                    <div class="skill-fill"
-                        style="width: 75%;"
-                        title="75%">
-                    </div>
-                </div>
-
-            </div>
-
-
-            <div class="skill">
-
-                <label>Excel</label>
-
-                <div class="skill-bar">
-                    <div class="skill-fill"
-                        style="width: 85%;"
-                        title="85%">
-                    </div>
-                </div>
-
-            </div>
-
+    <section class="section skills-section" id="skills">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow">02 / TOOLKIT</p><h2>Tools I work with<span class="accent">.</span></h2></div>
+          <p>A growing toolkit for analysing information, communicating findings and building practical solutions.</p>
         </div>
-
-
-        <!-- RIGHT: PROJECT LIST -->
-
-        <div class="projects-panel">
-
-            <h2>List of Projects</h2>
-
-            <ul class="projects-list">
-
-                <li>
-                    Heart Analysis using Jupyter Notebook
-                </li>
-
-                <li>
-                    World Happiness Report Analysis
-                    (Jupyter Notebook Project)
-                </li>
-
-                <li>
-                    Heart Disease Analysis (R)
-                </li>
-
-            </ul>
-
+        <div class="skills-grid">
+          <article class="skill-card"><span class="skill-number">01</span><div class="skill-symbol">Py</div><h3>Python</h3><p>Data handling, analysis and notebooks</p></article>
+          <article class="skill-card"><span class="skill-number">02</span><div class="skill-symbol">R</div><h3>R Programming</h3><p>Statistical analysis and visualisation</p></article>
+          <article class="skill-card"><span class="skill-number">03</span><div class="skill-symbol">SQL</div><h3>SQL</h3><p>Querying and working with databases</p></article>
+          <article class="skill-card"><span class="skill-number">04</span><div class="skill-symbol">X</div><h3>Excel</h3><p>Data organisation and reporting</p></article>
+          <article class="skill-card"><span class="skill-number">05</span><div class="skill-symbol">BI</div><h3>Power BI</h3><p>Business intelligence and dashboards</p></article>
+          <article class="skill-card"><span class="skill-number">06</span><div class="skill-symbol">SP</div><h3>SPSS</h3><p>Statistical analysis</p></article>
+          <article class="skill-card"><span class="skill-number">07</span><div class="skill-symbol">J</div><h3>Jupyter</h3><p>Interactive analysis and documentation</p></article>
+          <article class="skill-card"><span class="skill-number">08</span><div class="skill-symbol">IT</div><h3>IT Support</h3><p>Computer, network and user support</p></article>
         </div>
-
+      </div>
     </section>
 
-
-    <!-- ================= PROJECTS SECTION ================= -->
-
-    <section id="projects" class="projects-section">
-
-        <h2>Projects</h2>
-
-
-        <!-- PROJECT 1 -->
-
-        <div class="project-card">
-
-            <h3>
-                Heart Analysis using Jupyter Notebook
-            </h3>
-
-            <p>
-                Developed an end-to-end heart disease prediction
-                pipeline in Python using Random Forest, achieving
-                85.8% AUC, covering data analysis, model fine-tuning,
-                and production deployment with a Flask REST API.
-            </p>
-
-            <img src="project3.png"
-                alt="Heart Analysis Jupyter Notebook Project"
-                class="project-image">
-
-            <a href="https://github.com/Gracie2004/Heart-analysis-using-jupyter-notebook/blob/main/Heart.ipynb"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="view-button">
-                View Project
-            </a>
-
+    <section class="section experience-section" id="experience">
+      <div class="container section-grid">
+        <div><p class="eyebrow">03 / EXPERIENCE</p><h2>Learning by<br><span class="muted-heading">doing.</span></h2></div>
+        <div class="experience-card">
+          <div class="experience-top"><span class="experience-tag">INDUSTRIAL ATTACHMENT</span><span class="experience-location">Kenya</span></div>
+          <h3>ICT & Operations Support</h3>
+          <p class="experience-org">Kenya Ordnance Factories Corporation (KOFC)</p>
+          <p>Supported day-to-day ICT and operational activities, gaining practical exposure to information systems, data records and technical support in a working environment.</p>
+          <ul class="experience-list">
+            <li>Assisted with stock-taking and maintaining departmental records using Excel.</li>
+            <li>Worked with ERP item information and documentation, including ISO-related records.</li>
+            <li>Supported computer maintenance, software installation and troubleshooting.</li>
+            <li>Gained hands-on exposure to basic networking, printers, CCTV systems and related ICT infrastructure.</li>
+          </ul>
         </div>
-
-
-        <!-- PROJECT 2 -->
-
-        <div class="project-card">
-
-            <h3>
-                World Happiness Report Analysis
-            </h3>
-
-            <p>
-                Used exploratory data analysis on the World Happiness
-                Report dataset to explore patterns and relationships
-                within the data.
-            </p>
-
-            <img src="project1.png"
-                alt="World Happiness Report Analysis Project"
-                class="project-image">
-
-            <a href="https://github.com/Gracie2004/Jupyter-notebook-project/blob/main/Grace_Project.ipynb"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="view-button">
-                View Project
-            </a>
-
-        </div>
-
-
-        <!-- PROJECT 3 -->
-
-        <div class="project-card">
-
-            <h3>
-                Heart Disease Analysis using R
-            </h3>
-
-            <p>
-                This report analyzes the Heart Disease dataset
-                from UCI with 303 patients using R for statistical
-                analysis and data visualization.
-            </p>
-
-            <img src="project2.png"
-                alt="Heart Disease Analysis using R"
-                class="project-image">
-
-            <a href="https://github.com/Gracie2004/test-repo2/blob/main/heart_analysis.html"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="view-button">
-                View Project
-            </a>
-
-        </div>
-
+      </div>
     </section>
 
-
-    <!-- ================= CONTACT SECTION ================= -->
-
-    <section id="contact" class="contact-section">
-
-        <h2>Contact</h2>
-
-        <div class="contact-container">
-
-
-            <!-- LEFT: CONTACT FORM -->
-
-            <div class="contact-left">
-
-                <form id="contact-form"
-                    action="https://formspree.io/f/mbdzlrkv"
-                    method="POST">
-
-
-                    <div class="contact-item">
-
-                        <label for="visitor-name">
-                            Name
-                        </label>
-
-                        <input type="text"
-                            id="visitor-name"
-                            name="visitor-name"
-                            placeholder="Your Name"
-                            required>
-
-                    </div>
-
-
-                    <div class="contact-item">
-
-                        <label for="visitor-email">
-                            Email
-                        </label>
-
-                        <input type="email"
-                            id="visitor-email"
-                            name="visitor-email"
-                            placeholder="Your Email"
-                            required>
-
-                    </div>
-
-
-                    <div class="contact-item">
-
-                        <label for="visitor-message">
-                            Message
-                        </label>
-
-                        <textarea
-                            id="visitor-message"
-                            name="visitor-message"
-                            rows="5"
-                            placeholder="Type your message..."
-                            required></textarea>
-
-                    </div>
-
-
-                    <button type="submit"
-                        id="submit-btn">
-                        Send
-                    </button>
-
-
-                    <!-- SUCCESS MESSAGE -->
-
-                    <p id="form-success"
-                        style="display:none; color:#4CAF50; margin-top:10px; font-weight:500;">
-
-                        ✅ Message sent!
-                        I'll get back to you soon.
-
-                    </p>
-
-
-                    <!-- ERROR MESSAGE -->
-
-                    <p id="form-error"
-                        style="display:none; color:#e53935; margin-top:10px; font-weight:500;">
-
-                        ❌ Something went wrong.
-                        Please try again.
-
-                    </p>
-
-                </form>
-
-            </div>
-
-
-            <!-- DOTTED LINE -->
-
-            <div class="dotted-line"></div>
-
-
-            <!-- RIGHT: CONTACT INFORMATION -->
-
-            <div class="contact-right">
-
-
-                <!-- ADDRESS -->
-
-                <div class="contact-item">
-
-                    <label>Address</label>
-
-                    <p>
-                        Eldoret, Kenya
-                    </p>
-
-                </div>
-
-
-                <!-- PHONE -->
-
-                <div class="contact-item">
-
-                    <label>Phone</label>
-
-                    <p>
-
-                        <a href="tel:+254702277553">
-                            +254 702277553
-                        </a>
-
-                    </p>
-
-                </div>
-
-
-                <!-- EMAIL -->
-
-                <div class="contact-item">
-
-                    <label>Email</label>
-
-                    <p>
-
-                        <a href="mailto:gracenganga293@gmail.com">
-                            gracenganga293@gmail.com
-                        </a>
-
-                    </p>
-
-                </div>
-
-
-                <!-- GITHUB & LINKEDIN -->
-
-                <div class="contact-item">
-
-                    <label>Professional Profiles</label>
-
-                    <p>
-
-                        <a href="https://github.com/Gracie2004"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            aria-label="GitHub">
-
-                            <img
-                                src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/github.svg"
-                                alt="GitHub"
-                                class="social-icon">
-
-                        </a>
-
-
-                        <a href="https://www.linkedin.com/in/grace-w-ng-ang-a-5a2b4636a"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            aria-label="LinkedIn">
-
-                            <img
-                                src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/linkedin.svg"
-                                alt="LinkedIn"
-                                class="social-icon">
-
-                        </a>
-
-                    </p>
-
-                </div>
-
-            </div>
-
+    <section class="section education-section">
+      <div class="container education-inner">
+        <div><p class="eyebrow">EDUCATION & ACHIEVEMENT</p><h2>A strong foundation<br>for what comes next.</h2></div>
+        <div class="education-detail">
+          <span class="education-year">MOI UNIVERSITY</span>
+          <h3>Bachelor of Science in Applied Statistics with Computing</h3>
+          <p>Graduated with First Class Honours.</p>
+          <span class="achievement-pill">Academic achievement · Second top student</span>
         </div>
-
+      </div>
     </section>
 
-
-<!-- ================= FOOTER ================= -->
-
-<footer class="site-footer">
-
-    <div class="footer-container">
-
-        <!-- ABOUT -->
-        <div class="footer-column footer-about">
-            <h3>Grace Ng'ang'a</h3>
-
-            <p>
-                Data Analyst | Data Scientist | Freelancer
-            </p>
-
-            <p class="footer-description">
-                Turning data into meaningful insights and
-                practical solutions through statistics and computing.
-            </p>
+    <section class="section projects-section" id="projects">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow">04 / SELECTED WORK</p><h2>Projects & exploration<span class="accent">.</span></h2></div>
+          <p>A selection of academic and personal projects where I have applied analytical thinking and technical tools.</p>
         </div>
-
-
-        <!-- QUICK LINKS -->
-        <div class="footer-column">
-            <h3>Quick Links</h3>
-
-            <ul class="footer-links">
-                <li><a href="#about">About Me</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-image-wrap"><img src="project3.png" alt="Heart analysis project preview" class="project-image" loading="lazy" onerror="this.parentElement.classList.add('image-fallback');"></div>
+            <div class="project-body"><div class="project-meta"><span>PYTHON · JUPYTER</span><span>01</span></div><h3>Heart Analysis</h3><p>Exploratory analysis of heart-related data using Python in Jupyter Notebook, applying data preparation and analytical techniques to investigate patterns in the dataset.</p><a class="project-link" href="https://github.com/Gracie2004/Heart-analysis-using-jupyter-notebook" target="_blank" rel="noopener noreferrer">View repository <span>↗</span></a></div>
+          </article>
+          <article class="project-card">
+            <div class="project-image-wrap"><img src="project1.png" alt="World Happiness Report analysis preview" class="project-image" loading="lazy" onerror="this.parentElement.classList.add('image-fallback');"></div>
+            <div class="project-body"><div class="project-meta"><span>PYTHON · DATA EXPLORATION</span><span>02</span></div><h3>World Happiness Report</h3><p>Explored the World Happiness Report dataset to examine patterns and relationships among selected indicators and communicate findings through notebook-based analysis.</p><a class="project-link" href="https://github.com/Gracie2004/Jupyter-notebook-project" target="_blank" rel="noopener noreferrer">View repository <span>↗</span></a></div>
+          </article>
+          <article class="project-card">
+            <div class="project-image-wrap"><img src="project2.png" alt="Heart disease analysis in R preview" class="project-image" loading="lazy" onerror="this.parentElement.classList.add('image-fallback');"></div>
+            <div class="project-body"><div class="project-meta"><span>R · STATISTICS</span><span>03</span></div><h3>Heart Disease Analysis</h3><p>Statistical analysis and visualisation of the UCI Heart Disease dataset, exploring clinical variables in a dataset of 303 patient records.</p><a class="project-link" href="https://github.com/Gracie2004/test-repo2" target="_blank" rel="noopener noreferrer">View repository <span>↗</span></a></div>
+          </article>
         </div>
+        <p class="projects-note">More projects and learning experiments are available on <a href="https://github.com/Gracie2004" target="_blank" rel="noopener noreferrer">my GitHub profile ↗</a>.</p>
+      </div>
+    </section>
 
-
-        <!-- CONTACT -->
-        <div class="footer-column">
-            <h3>Contact Me</h3>
-
-            <p>
-                <i class="fas fa-map-marker-alt"></i>
-                Eldoret, Kenya
-            </p>
-
-            <p>
-                <i class="fas fa-phone"></i>
-                <a href="tel:+254702277553">
-                    +254 702277553
-                </a>
-            </p>
-
-            <p>
-                <i class="fas fa-envelope"></i>
-                <a href="mailto:gracenganga293@gmail.com">
-                    gracenganga293@gmail.com
-                </a>
-            </p>
+    <section class="section contact-section" id="contact">
+      <div class="container contact-layout">
+        <div class="contact-copy"><p class="eyebrow">05 / CONTACT</p><h2>Have a project<br>or opportunity<span class="accent">?</span></h2><p>I welcome conversations about data, research, analytics, collaborations and opportunities to contribute.</p><a class="contact-email" href="mailto:gracenganga293@gmail.com">gracenganga293@gmail.com ↗</a></div>
+        <div class="contact-panel">
+          <h3>Let's connect</h3>
+          <p>Find me through these professional channels.</p>
+          <a href="https://www.linkedin.com/in/grace-w-ng-ang-a-5a2b4636a" target="_blank" rel="noopener noreferrer"><span>LinkedIn</span><span>Professional profile ↗</span></a>
+          <a href="https://github.com/Gracie2004" target="_blank" rel="noopener noreferrer"><span>GitHub</span><span>Code & projects ↗</span></a>
+          <a href="mailto:gracenganga293@gmail.com"><span>Email</span><span>Send a message ↗</span></a>
+          <a href="https://wa.me/qr/YQ4OACNUDE4ZH1" target="_blank" rel="noopener noreferrer"><span>WhatsApp</span><span>Start a conversation ↗</span></a>
         </div>
+      </div>
+    </section>
+  </main>
 
-
-        <!-- SOCIAL MEDIA -->
-        <div class="footer-column">
-            <h3>Follow Me</h3>
-
-            <p>Connect with me on social media.</p>
-
-            <div class="social-links">
-
-                <a href="https://www.facebook.com/share/19Keo3fbLY/"
-                   target="_blank"
-                   rel="noopener noreferrer"
-                   aria-label="Facebook">
-                    <i class="fab fa-facebook-f"></i>
-                </a>
-
-                <a href="https://www.instagram.com/itz_gracie2026?stkn=YnpscmZic2dtY2My"
-                   target="_blank"
-                   rel="noopener noreferrer"
-                   aria-label="Instagram">
-                    <i class="fab fa-instagram"></i>
-                </a>
-
-                <a href="https://www.tiktok.com/@wambui..nganga?is_from_webapp=1&sender_device=pc"
-                   target="_blank"
-                   rel="noopener noreferrer"
-                   aria-label="TikTok">
-                    <i class="fab fa-tiktok"></i>
-                </a>
-
-                <a href="https://wa.me/qr/YQ4OACNUDE4ZH1"
-                   target="_blank"
-                   rel="noopener noreferrer"
-                   aria-label="WhatsApp">
-                    <i class="fab fa-whatsapp"></i>
-                </a>
-
-                <a href="https://github.com/Gracie2004"
-                   target="_blank"
-                   rel="noopener noreferrer"
-                   aria-label="GitHub">
-                    <i class="fab fa-github"></i>
-                </a>
-
-                <a href="https://www.linkedin.com/in/grace-w-ng-ang-a-5a2b4636a"
-                   target="_blank"
-                   rel="noopener noreferrer"
-                   aria-label="LinkedIn">
-                    <i class="fab fa-linkedin-in"></i>
-                </a>
-
-            </div>
-        </div>
-
-    </div>
-
-
-    <!-- FOOTER BOTTOM -->
-
-    <div class="footer-bottom">
-        <p>
-            &copy;
-            <span id="year"></span>
-            Grace Ng'ang'a. All Rights Reserved.
-        </p>
-    </div>
-
-</footer>
-
-
-<!-- AUTOMATIC YEAR -->
-
-<script>
-    document.getElementById("year").textContent = new Date().getFullYear();
-</script>
-
-
+  <footer class="site-footer">
+    <div class="container footer-inner"><a class="brand footer-brand" href="#home">G<span>.</span></a><p>Designed with intention. Built around curiosity and data.</p><span>© <span id="year"></span> Grace Wambui Ng'ang'a</span></div>
+  </footer>
 </body>
-
 </html>

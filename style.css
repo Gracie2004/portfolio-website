@@ -677,3 +677,60 @@ h3 { font-size:clamp(1.25rem,2vw,1.6rem); line-height:1.3; }
   .profile-photo { max-height:490px; }
   .hero-copy { text-align:left; }
 }
+
+
+/* Mobile hero: keep the portrait clear and move the quote outside its surface. */
+@media (max-width: 680px) {
+  .hero-layout { display: flex; flex-direction: column; align-items: stretch; gap: 8px; }
+  .hero-copy { order: 1; }
+  .hero-visual { order: 2; width: 100%; min-height: 455px; margin: 18px 0 0; overflow: visible; }
+  .portrait-frame { width: min(270px, 70vw); margin: 42px auto 0; }
+  .note-top {
+    top: 0; left: 50%; right: auto; transform: translateX(-50%);
+    white-space: nowrap; z-index: 4; padding: 9px 14px;
+    background: rgba(5, 17, 49, .96);
+  }
+  .note-bottom { right: 0; bottom: 0; z-index: 4; }
+  .data-stage { inset: 8px -8px 0; overflow: hidden; opacity: .95; }
+  .panel-chart { left: -4px; top: 100px; width: 145px; height: 120px; }
+  .panel-line { right: -5px; bottom: 55px; width: 155px; height: 110px; }
+  .orbit-a { width: 360px; height: 260px; left: 50%; top: 90px; transform: translateX(-50%) rotate(-24deg); }
+  .orbit-b { width: 300px; height: 350px; right: 50%; top: 55px; transform: translateX(50%) rotate(35deg); }
+}
+
+/* Richer motion behind the portrait: animated grid, signal traces and data points. */
+.data-stage::before {
+  content: "";
+  position: absolute;
+  inset: 2% 0;
+  background-image:
+    linear-gradient(rgba(58,145,255,.10) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(58,145,255,.10) 1px, transparent 1px),
+    radial-gradient(circle at 50% 50%, rgba(18,104,255,.22), transparent 62%);
+  background-size: 34px 34px, 34px 34px, auto;
+  mask-image: radial-gradient(ellipse, #000 28%, transparent 76%);
+  animation: data-grid-drift 18s linear infinite;
+  pointer-events: none;
+}
+.data-stage::after {
+  content: "";
+  position: absolute;
+  width: 140%;
+  height: 2px;
+  left: -20%;
+  top: 50%;
+  background: linear-gradient(90deg, transparent, rgba(72,177,255,.8), transparent);
+  box-shadow: 0 0 22px rgba(49,139,255,.55);
+  transform: rotate(-22deg);
+  animation: data-scan 5.5s ease-in-out infinite;
+  pointer-events: none;
+}
+.data-panel { z-index: 1; }
+.data-orbit { animation: orbit-drift 16s linear infinite; }
+.orbit-b { animation-direction: reverse; }
+@keyframes data-grid-drift { from { background-position: 0 0, 0 0, center; } to { background-position: 68px 34px, 34px 68px, center; } }
+@keyframes data-scan { 0%,100% { opacity: .15; transform: translateY(-95px) rotate(-22deg); } 50% { opacity: .9; transform: translateY(95px) rotate(-22deg); } }
+@keyframes orbit-drift { to { rotate: 360deg; } }
+@media (prefers-reduced-motion: reduce) {
+  .data-stage::before, .data-stage::after, .data-orbit { animation: none !important; }
+}
